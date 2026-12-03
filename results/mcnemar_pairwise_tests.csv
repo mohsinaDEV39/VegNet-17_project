@@ -1,0 +1,37 @@
+A,B,b,c,p,p_holm
+Custom CNN,ResNet50,1,4,0.375,1.0
+Custom CNN,VGG16,4,2,0.6875,1.0
+Custom CNN,DenseNet121,1,4,0.375,1.0
+Custom CNN,MobileNetV2,3,4,1.0,1.0
+Custom CNN,EfficientNet-B0,0,4,0.125,1.0
+Custom CNN,InceptionV3,1,3,0.625,1.0
+Custom CNN,ViT-B/16,1,5,0.21875,1.0
+Custom CNN,VegNet-17 Hybrid,3,3,1.0,1.0
+ResNet50,VGG16,6,1,0.125,1.0
+ResNet50,DenseNet121,1,1,1.0,1.0
+ResNet50,MobileNetV2,3,1,0.625,1.0
+ResNet50,EfficientNet-B0,0,1,1.0,1.0
+ResNet50,InceptionV3,2,1,1.0,1.0
+ResNet50,ViT-B/16,1,2,1.0,1.0
+ResNet50,VegNet-17 Hybrid,4,1,0.375,1.0
+VGG16,DenseNet121,0,5,0.0625,1.0
+VGG16,MobileNetV2,2,5,0.453125,1.0
+VGG16,EfficientNet-B0,0,6,0.03125,1.0
+VGG16,InceptionV3,1,5,0.21875,1.0
+VGG16,ViT-B/16,1,7,0.0703125,1.0
+VGG16,VegNet-17 Hybrid,3,5,0.7265625,1.0
+DenseNet121,MobileNetV2,3,1,0.625,1.0
+DenseNet121,EfficientNet-B0,0,1,1.0,1.0
+DenseNet121,InceptionV3,2,1,1.0,1.0
+DenseNet121,ViT-B/16,1,2,1.0,1.0
+DenseNet121,VegNet-17 Hybrid,4,1,0.375,1.0
+MobileNetV2,EfficientNet-B0,0,3,0.25,1.0
+MobileNetV2,InceptionV3,2,3,1.0,1.0
+MobileNetV2,ViT-B/16,1,4,0.375,1.0
+MobileNetV2,VegNet-17 Hybrid,4,3,1.0,1.0
+EfficientNet-B0,InceptionV3,2,0,0.5,1.0
+EfficientNet-B0,ViT-B/16,1,1,1.0,1.0
+EfficientNet-B0,VegNet-17 Hybrid,4,0,0.125,1.0
+InceptionV3,ViT-B/16,1,3,0.625,1.0
+InceptionV3,VegNet-17 Hybrid,3,1,0.625,1.0
+ViT-B/16,VegNet-17 Hybrid,4,0,0.125,1.0

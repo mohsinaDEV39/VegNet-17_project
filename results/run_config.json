@@ -1,0 +1,30 @@
+{
+  "dataset_dir": "/content/drive/MyDrive/Veg_dataset",
+  "num_classes": 17,
+  "img_size": 224,
+  "inception_img_size": 299,
+  "seed": 42,
+  "split": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "valid_exts": [
+    ".bmp",
+    ".jpeg",
+    ".jpg",
+    ".png",
+    ".tif",
+    ".tiff",
+    ".webp"
+  ],
+  "use_local_cache": true,
+  "cache_max_side": 512,
+  "quick_test": false,
+  "device": "cuda",
+  "gpu": "NVIDIA L4",
+  "amp": true,
+  "class_weighted_loss": true,
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130"
+}
